@@ -34,4 +34,4 @@ Aplicación de consola construida con Dart para realizar peticiones y respuestas
     ![alt text](get_request_example.png)
 
     * Ejemplo de petición POST
-    ![alt text](post_request_exampel.png)
+    ![alt text](post_request_example.png)
